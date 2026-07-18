@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 语义色：亮/暗两套值，组件只用语义类名 */
+@theme inline {
+  --color-base: var(--c-base);
+  --color-card: var(--c-card);
+  --color-field: var(--c-field);
+  --color-edge: var(--c-edge);
+  --color-ink: var(--c-ink);
+  --color-sub: var(--c-sub);
+  --color-dim: var(--c-dim);
+  --color-faint: var(--c-faint);
+  --color-up: var(--c-up);
+  --color-upbg: var(--c-upbg);
+  --color-down: var(--c-down);
+  --color-downbg: var(--c-downbg);
+  --color-accent: var(--c-accent);
+  --color-accentbg: var(--c-accentbg);
+}
+
+:root {
+  --c-base: #f2f4f8;
+  --c-card: #ffffff;
+  --c-field: #ffffff;
+  --c-edge: #dde3ea;
+  --c-ink: #14181f;
+  --c-sub: #3d4756;
+  --c-dim: #66707f;
+  --c-faint: #9aa4b2;
+  --c-up: #00875a;
+  --c-upbg: #d9f2e5;
+  --c-down: #d1345b;
+  --c-downbg: #fbe0e7;
+  --c-accent: #0284c7;
+  --c-accentbg: #dceefb;
+}
+
+.dark {
+  --c-base: #0d1117;
+  --c-card: #161b22;
+  --c-field: #0d1117;
+  --c-edge: #2b3138;
+  --c-ink: #e6edf3;
+  --c-sub: #b3bcc8;
+  --c-dim: #79828e;
+  --c-faint: #565f6b;
+  --c-up: #34d399;
+  --c-upbg: #34d3991f;
+  --c-down: #fb7185;
+  --c-downbg: #fb71851f;
+  --c-accent: #38bdf8;
+  --c-accentbg: #38bdf81f;
+}
+
+body {
+  background-color: var(--c-base);
+  color: var(--c-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
